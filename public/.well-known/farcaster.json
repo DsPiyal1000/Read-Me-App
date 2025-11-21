@@ -1,0 +1,28 @@
+{
+    "accountAssociation": {
+        "header": "",
+        "payload": "",
+        "signature": ""
+      },
+    "baseBuilder": {
+        "allowedAddresses": [""]
+    },
+    "miniapp": {
+      "version": "1",
+      "name": "ReadMe",
+      "subtitle": "Stay on top of Topics", 
+      "description": "Screentime alert",
+      "screenshotUrls": ["https://read-me-app-iota.vercel.app/screenshot.svg"],
+      "iconUrl": "https://read-me-app-iota.vercel.app/icon.svg",
+      "splashImageUrl": "https://read-me-app-iota.vercel.app/name.svg",
+      "splashBackgroundColor": "#000000",
+      "homeUrl": "https://read-me-app-iota.vercel.app/",
+      "primaryCategory": "productivity",
+      "tags": ["casts", "curated", "filter", "topic", "crypto" ],
+      "heroImageUrl": "https://read-me-app-iota.vercel.app/icon.svg", 
+      "tagline": "find the right casts",
+      "ogTitle": "ReadMe",
+      "ogDescription": "Find Casts on specific topics",
+      "ogImageUrl": "https://read-me-app-iota.vercel.app/icon.svg"
+    }
+}

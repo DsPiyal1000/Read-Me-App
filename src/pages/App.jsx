@@ -5,8 +5,14 @@ import CastList from '../components/CastList'
 import { AppProvider, useApp } from '../contexts/AppContext'
 import { useTopicCasts } from '../hooks/useTopicCasts'
 import ApiKeyWarning from '../components/ApiKeyWarning'
+import { sdk } from '@farcaster/miniapp-sdk';
+import { useEffect } from 'react';
 
 function Main(){
+      useEffect(() => {
+        sdk.actions.ready();
+    }, []);
+
   const { selectedTopic } = useApp()
   const { casts, loading, error } = useTopicCasts(selectedTopic)
 
