@@ -1,11 +1,11 @@
 {
     "accountAssociation": {
-        "header": "",
-        "payload": "",
-        "signature": ""
-      },
+    "header": "eyJmaWQiOjE0NTQ0OTMsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHg3MDNGYUM2QmIyRDBBZjEwYmJGNEU3OEY0RDM4MjM4Mjk2YTQ5MzhFIn0",
+    "payload": "eyJkb21haW4iOiJyZWFkLW1lLWFwcC1pb3RhLnZlcmNlbC5hcHAifQ",
+    "signature": "lYWAnS4ndFf+g51aykgX6TL0UUpjbagOxhb+YZocejR5JVidjO91mHd22j7dUQm4sAfim22j176k6gIDkjq63Bs="
+  },
     "baseBuilder": {
-        "allowedAddresses": [""]
+        "allowedAddresses": ["0xD19FE3F7178e986E26A497D32096cd7E166be6ab"]
     },
     "miniapp": {
       "version": "1",
