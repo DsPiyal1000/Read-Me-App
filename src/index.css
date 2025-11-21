@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Static fallback values for IDE parsing; Tailwind will enhance via classes */
+  --bru-border: #9cc3ff;
+}
+
+/* Basic neo-brutalist look */
+body {
+  @apply text-ink bg-bru-bg;
+  background-image: linear-gradient(#e5edff 1px, transparent 1px), linear-gradient(90deg, #e5edff 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.card {
+  @apply bg-white border-2 shadow-bru rounded-bru;
+  border-color: var(--bru-border);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center border-2 rounded-bru px-3 py-2 font-medium shadow-bru hover:-translate-y-0.5 transition-transform bg-white;
+  border-color: var(--bru-border);
+}
+
+.tag {
+  @apply inline-flex items-center border-2 rounded-bru px-2 py-1 text-sm shadow-bru bg-white hover:bg-bru-blue/10 cursor-pointer;
+  border-color: var(--bru-border);
+}
